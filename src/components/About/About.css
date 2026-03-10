@@ -1,0 +1,39 @@
+.about-container{
+    font-family: Arial;
+    background: linear-gradient(to right,#4a7bd0,#6fa3ef);
+    padding:40px;
+    min-height:100vh;
+}
+
+.about-header{
+    text-align:center;
+    color:white;
+    margin-bottom:30px;
+}
+
+.about-intro{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:30px;
+}
+
+.about-cards{
+    display:flex;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    flex:1;
+    box-shadow:0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.about-footer{
+    text-align:center;
+    color:white;
+    margin-top:40px;
+    font-weight:bold;
+}
